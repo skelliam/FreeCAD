@@ -1186,9 +1186,23 @@ void DSHOffsetController::configureToolWidget()
             WCheckbox::FirstBox,
             QApplication::translate("TaskSketcherTool_c1_offset", "Delete original geometries (U)")
         );
+        toolWidget->setCheckboxToolTip(
+            WCheckbox::FirstBox,
+            QApplication::translate(
+                "TaskSketcherTool_c1_offset",
+                "Delete the original geometries that were offset"
+            )
+        );
         toolWidget->setCheckboxLabel(
             WCheckbox::SecondBox,
             QApplication::translate("TaskSketcherTool_c2_offset", "Add offset constraint (J)")
+        );
+        toolWidget->setCheckboxToolTip(
+            WCheckbox::SecondBox,
+            QApplication::translate(
+                "TaskSketcherTool_c2_offset",
+                "Create distance constraints for the offset geometries"
+            )
         );
     }
 
